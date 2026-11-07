@@ -1,6 +1,6 @@
 # dall-e
 
-**MERN stack demo** for AI image generation — **React (Vite)** + **Express** + **MongoDB** + **Cloudinary**, calling the **OpenAI Images API**.
+**MERN AI Image Generation App** — full-stack DALL·E-style app: turn text prompts into images via OpenAI, save posts in MongoDB, host assets on Cloudinary, and browse or search a shared gallery. **React (Vite)** + **Express** + **MongoDB** + **Cloudinary**, calling the **OpenAI Images API**.
 
 ---
 
